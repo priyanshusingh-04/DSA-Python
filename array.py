@@ -35,7 +35,16 @@ for i in var:
 
 print('\n')
 
-copyArray = array(var.typecode,(x for x in var))#Copy's all the elements from the previous array
+copyArray = array(var.typecode,(x*2 for x in var))#Copy's all the elements from the previous array
+print("Copy Array")
+for i in copyArray:
+    print(i, end=" ")
+
+copyArray.pop() #Removes the last element.
+copyArray.pop(2) #Removes element of index 2.
+copyArray.remove(2) #Remove '2' from the array.
+
+print('\n')
 print("Copy Array")
 for i in copyArray:
     print(i, end=" ")
