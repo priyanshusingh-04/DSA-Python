@@ -24,3 +24,31 @@ for i in arr4:
     print(i, end=" ")
 
 print('\n')
+
+
+#logspace
+
+arr5=logspace(10,20,2)
+
+for i in arr5:
+    print(i, end=" ")
+
+print('\n')
+
+
+#zeros
+arr6=zeros(20)
+
+for i in arr6:
+    print(i, end=" ")
+
+print('\n')
+
+
+#ones
+arr7=ones(20)
+
+for i in arr7:
+    print(i, end=" ")
+
+print('\n')
