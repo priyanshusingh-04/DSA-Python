@@ -53,7 +53,7 @@ class Singularll:
     def printll(self):
         t1=self.head
         while(t1.next != None):
-            print(t1.data)
+            print(t1.data, end=" --> ")
             t1 = t1.next
         print(t1.data)
 
