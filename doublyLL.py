@@ -32,27 +32,44 @@ class doublyLL:
         self.head.prev = temp
         self.head = temp
 
-    def insertionInMiddle(self, value,x):
+    #def insertionInMiddle(self, value,x):
+    #    temp = Node(value)
+    #    t = self.head
+#
+    #    while(t != None):
+    #        if(t.data == x):
+    #            break
+    #        else:
+    #            t=t.next
+#
+    #    if(t == None):
+    #        print("Target value not found")
+    #        return
+#
+    #    temp.next = t.next
+    #    temp.prev = t
+#
+    #    if(t.next != None):
+    #        t.next.prev = temp
+#
+    #    t.next = temp
+
+    def insertInMid(self,value,x):
         temp = Node(value)
         t = self.head
-
-        while(t != None):
+        while(t.next != None):
             if(t.data == x):
                 break
             else:
                 t=t.next
 
-        if(t == None):
-            print("Target value not found")
-            return
-
         temp.next = t.next
+        t.next.prev=temp
+        t.next = temp
         temp.prev = t
 
-        if(t.next != None):
-            t.next.prev = temp
 
-        t.next = temp
+
 
     def deletionDLL(self,value):
         if(self.head == None):
@@ -89,7 +106,8 @@ obj.insertionaAtEnd(20)
 obj.insertionaAtEnd(30)
 obj.insertionaAtEnd(40)
 obj.insertionAtBeg(5)
-obj.insertionInMiddle(50,30)
+#obj.insertionInMiddle(50,30)
+obj.insertInMid(50,30)
 obj.printDLL()
 obj.deletionDLL(5)
 obj.deletionDLL(30)
