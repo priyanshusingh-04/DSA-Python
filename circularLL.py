@@ -51,6 +51,36 @@ class singlyCircularLL:
         else:
             print("Linked list is empty")
            
+    def deleteLL(self, value):
+        t=self.head
+        prev = t
+        if(t != None):
+            if(t.data == value):
+                if(t.next == self.head):
+                    self.head=None
+                    return
+                self.head = t.next
+                while(t.next != self.head):
+                    t=t.next
+                t.next=self.head
+                return
+            
+            while(t.next != self.head):
+                if(t.data == value): 
+                    prev.next=t.next
+                    return
+                else:
+                    prev=t
+                    t=t.next
+            if(t.data == value):
+                prev.next = t.next
+            else:
+                print("Value not found")
+        else:
+            print("Linked List is empty")
+            
+
+        
 
         
 
@@ -88,6 +118,7 @@ obj.insertionAtEnd(20)
 obj.insertionAtEnd(30)
 obj.insertAtBeg(5)
 obj.insertAtMid(40,30)
+obj.deleteLL(40)
 obj.printLL()
 obj.checkCircular()
 
